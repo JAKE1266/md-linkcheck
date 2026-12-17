@@ -1,3 +1,4 @@
+> **宸插苟鍏?[devkit](https://github.com/JAKE1266/devkit)锛岃浣跨敤 `devkit links`** 鈥?鏈粨搴撲繚鐣欎负鍘嗗彶鍙傝€冦€俙n
 # md-linkcheck
 
 > 零依赖的 Markdown 链接检查器 —— 找出**本地死链、损坏锚点、未定义引用**，支持目录递归扫描。
